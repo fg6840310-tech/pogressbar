@@ -1,0 +1,16 @@
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\bin\Debug\net10.0-windows\POGRESSBAR.exe
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\bin\Debug\net10.0-windows\POGRESSBAR.deps.json
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\bin\Debug\net10.0-windows\POGRESSBAR.runtimeconfig.json
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\bin\Debug\net10.0-windows\POGRESSBAR.dll
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\bin\Debug\net10.0-windows\POGRESSBAR.pdb
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.Form1.resources
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.csproj.GenerateResource.cache
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.AssemblyInfoInputs.cache
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.AssemblyInfo.cs
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.csproj.CoreCompileInputs.cache
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.dll
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\refint\POGRESSBAR.dll
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.pdb
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\POGRESSBAR.genruntimeconfig.cache
+C:\Users\josek\source\repos\POGRESSBAR\POGRESSBAR\obj\Debug\net10.0-windows\ref\POGRESSBAR.dll
